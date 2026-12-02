@@ -1,5 +1,5 @@
 fastapi[all]==0.163.0
-Authlib==1.9.1
+Authlib==1.9.10
 SQLAlchemy==2.1.8
 psycopg[binary]==3.3.9
 bcrypt==5.0.0
