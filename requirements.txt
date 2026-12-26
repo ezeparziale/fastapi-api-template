@@ -1,4 +1,4 @@
-fastapi[all]==0.165.2
+fastapi[all]==0.168.3
 Authlib==1.9.10
 SQLAlchemy==2.1.9
 psycopg[binary]==3.3.9
